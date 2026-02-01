@@ -6,7 +6,7 @@ import {
   Typography,
 } from "@mui/material";
 
-function TodoItem({ todo }) {
+function TodoItem({ todo,fetchdetails }) {
   return (
     <Card
       sx={{
@@ -23,6 +23,7 @@ function TodoItem({ todo }) {
       </CardContent>
       <CardActions>
         <Button
+        onClick={()=>fetchdetails(todo.id)}
           sx={{
             backgroundColor: "#000000",
             color: "#fff",
